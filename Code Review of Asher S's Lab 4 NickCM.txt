@@ -1,0 +1,25 @@
+**********Code Review of Asher S's Lab 4***********
+*                 by NickCM                       *
+*                                                 *
+* Is the code generally readable and              *
+* well-documented?                                *
+*                                                 *
+* Code is the same as lab 3, so code is simple    *
+* and clean still.                                *
+*                                                 *
+* Did you find any software defects?              *
+*                                                 *
+* Did not find any defects!                       *
+*                                                 *
+* What was one way that their solution            *
+* differed from yours?                            *
+*                                                 *
+* I used a databasemethods class in my library,   *
+* to load the data from my csv. They loaded the   *
+* data with a dataset file.                       *
+*                                                 *
+* Do you have any other constructive              *
+* comments for the author?                        *
+*                                                 *
+* None.                                           *
+***************************************************
