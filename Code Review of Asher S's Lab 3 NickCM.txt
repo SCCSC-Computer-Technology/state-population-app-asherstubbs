@@ -1,0 +1,25 @@
+**********Code Review of Asher S's Lab 3***********
+*                 by NickCM                       *
+*                                                 *
+* Is the code generally readable and              *
+* well-documented?                                *
+*                                                 *
+* Code is clean and readable, but there are no    *
+* comments.                                       *
+*                                                 *
+* Did you find any software defects?              *
+*                                                 *
+* Did not find any defects!                       *
+*                                                 *
+* What was one way that their solution            *
+* differed from yours?                            *
+*                                                 *
+* They use a dataset with the info to create a    *
+* table to show the data.                         *
+* I used a csv with data to fill a table.         *
+*                                                 *
+* Do you have any other constructive              *
+* comments for the author?                        *
+*                                                 *
+* None.                                           *
+***************************************************
